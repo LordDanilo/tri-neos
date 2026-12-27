@@ -232,7 +232,7 @@ $('#lista-preguntas').innerHTML = PREGUNTAS.filter(q => q.respuesta || borrador)
   $('#anterior-contenido').innerHTML = `
     <div class="titulo"><h2>${E.nombre ? `Así fue ${esc(E.nombre)}` : 'Así fue la edición anterior'}</h2>
     <p>${esc(E.resumen) || (vacio && !borrador ? 'Estamos juntando las fotos y los mejores momentos. Muy pronto los verás aquí.' : falta('Falta el resumen: qué fue, quiénes vinieron, qué quedó'))}</p></div>
-    ${E.cifras.length ? `<div class="cifras">${E.cifras.map(c => `<div><b>${esc(c.valor)}</b>${esc(c.texto)}</div>`).join('')}</div>` : borrador ? `<p class="cifras">${falta('Faltan las cifras: asistentes, charlas, proyectos')}</p>` : ''}
+    ${E.cifras.length ? `<div class="cifras">${E.cifras.map(c => `<div><b>${esc(c.valor)}</b><span>${esc(c.texto)}</span>${c.detalle ? `<small>${esc(c.detalle)}</small>` : ''}</div>`).join('')}</div>` : borrador ? `<p class="cifras">${falta('Faltan las cifras: asistentes, charlas, proyectos')}</p>` : ''}
     ${fotos ? `<div class="fotos">${fotos}</div>` : ''}
     ${izq || der ? `<div class="relato">${izq}${der}</div>` : ''}
     ${tiktoks ? `<div class="videos"><div><h3>Revívelo en video</h3><p>Más momentos en <a href="${esc(REDES.find(r => r.nombre === 'TikTok')?.enlace)}" target="_blank" rel="noopener">nuestro TikTok</a>.</p></div><div class="tiktoks">${tiktoks}</div></div>` : borrador ? `<p class="sub">${falta('Faltan los enlaces de TikTok (tiktoks en js/datos.js)')}</p>` : ''}

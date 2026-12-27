@@ -91,8 +91,8 @@ const EDICION_ANTERIOR = {
   pagina: 'https://lorddanilo.github.io/patobrownies/',
 
   cifras: [
-    { valor: '25', texto: 'asistentes' },
-    { valor: '3', texto: 'charlas: Dev con IA, QA y Seguridad' },
+    { valor: '25', texto: 'asistentes', detalle: 'en Cochabamba' },
+    { valor: '3', texto: 'charlas', detalle: 'Dev con IA, QA y Seguridad' },
   ],
   // La primera foto sale grande. "ampliada" es opcional: se abre al tocar la foto.
   fotos: [
