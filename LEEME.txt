@@ -1,0 +1,22 @@
+Tri-NeOS Gathering
+
+VER EN TU COMPUTADORA
+Abre index.html en el navegador (necesita internet para las fuentes y el árbol 3D).
+Los recuadros rojos "Falta..." solo se ven en tu computadora, nunca en la web publicada.
+
+EDITAR
+Todo el contenido está en js/datos.js: lugar, registro, redes, videos de TikTok, preguntas, charlas, áreas, programa y edición anterior.
+Las cartas del árbol llegan a un formulario de Google: se conecta en CARTA (js/datos.js).
+Las fotos de la edición anterior van en img/evento-anterior/.
+
+PUBLICAR EN GITHUB PAGES
+1. Sube esta carpeta a un repositorio (index.html debe quedar en la raíz).
+2. En el repositorio: Settings > Pages > Deploy from a branch > main > / (root).
+
+ARCHIVOS
+js/fisica.js    reglas y dificultad de la carrera (PISTAS)
+js/carrera.js   dibujo y controles de la carrera
+js/arbol.js     árbol 3D; los deseos se guardan solo en el navegador de cada persona
+js/pagina.js    nevada, contador, áreas, galería y reserva
+img/areas/      afiches de cada área
+para-linkedin/  fotos originales para publicar; no se sube a GitHub

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tri-NeOS Gathering | Sábado 9 de enero</title>
+<meta name="description" content="Charlas, networking con premios y chocolatada. Sábado 9 de enero, 14:00, Cochabamba, Bolivia. Entrada gratuita.">
+<meta property="og:title" content="Tri-NeOS Gathering">
+<meta property="og:description" content="Charlas, networking con premios y chocolatada. Sábado 9 de enero, 14:00, Cochabamba, Bolivia. Entrada gratuita.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07031f">
+<link rel="icon" href="img/icono.png">
+<meta property="og:url" content="https://lorddanilo.github.io/tri-neos/">
+<meta property="og:image" content="https://lorddanilo.github.io/tri-neos/img/compartir.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<canvas class="nevada" aria-hidden="true"></canvas>
+<a class="saltar" href="#plan">Saltar al contenido</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="img/logo.webp" alt="" width="48" height="48">Tri-NeOS</a>
+  <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="secciones">Menú</button>
+  <nav id="secciones" aria-label="Secciones">
+    <a href="#plan">El plan</a>
+    <a href="#anterior">Evento anterior</a>
+    <a href="#areas">Áreas</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#carrera">Carrera</a>
+    <a href="#arbol">Árbol</a>
+  </nav>
+  <a class="boton chico" href="#reserva">Registrarme</a>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <img class="mascota" src="img/mascota-trineo.webp" alt="La unicornio de Tri-NeOS conduce un trineo de neón cargado de regalos" width="1086" height="985" fetchpriority="high">
+  <svg class="paisaje" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="n1" x2="0" y2="1"><stop stop-color="#4B3FE0"/><stop offset="1" stop-color="#1B1070"/></linearGradient>
+      <linearGradient id="n2" x2="0" y2="1"><stop stop-color="#8E8BFF"/><stop offset=".5" stop-color="#3B34C9"/><stop offset="1" stop-color="#150B52"/></linearGradient>
+      <linearGradient id="p" x2="0" y2="1"><stop stop-color="#2FD9FF"/><stop offset=".45" stop-color="#2A3BD0"/><stop offset="1" stop-color="#7A22C9"/></linearGradient>
+    </defs>
+    <path d="M0 150Q180 70 400 130T860 120 1440 60V300H0Z" fill="url(#n1)" stroke="#8F7BFF" stroke-width="2"/>
+    <g id="pinos"></g>
+    <path d="M-10 262C260 262 500 240 760 200S1200 140 1450 58V310H-10Z" fill="url(#n2)" stroke="#C9C6FF" stroke-width="3"/>
+    <path id="ruta" d="M1560 20C1300 110 1120 148 760 200S260 262-140 262" fill="none"/>
+    <g id="trineos"></g>
+  </svg>
+  <div class="portada-texto">
+    <p class="presentan">UnicornioCademy <i></i> Unicornio Recursivo</p>
+    <h1><img src="img/letrero.webp" alt="Tri-NeOS Gathering" width="812" height="289"></h1>
+    <p class="cuando">Charlas, networking con premios y chocolatada para estudiantes, egresados y profesionales de tecnología</p>
+    <p class="placa"><span id="fecha">Sábado 9 de enero</span><i></i><span id="hora">14:00</span></p>
+    <p class="lugar" id="lugar"></p>
+    <div class="reloj" id="reloj" role="timer" aria-label="Tiempo para que empiece"></div>
+    <div class="acciones">
+      <a class="boton" href="#reserva">Registrarme gratis</a>
+      <a class="boton linea" href="#carrera">Jugar la carrera</a>
+    </div>
+  </div>
+</section>
+
+<section class="ancho plan" id="plan">
+  <div class="titulo">
+    <h2>Así será la tarde</h2>
+    <p>Primero escuchas, después juegas y al final brindamos con chocolate.</p>
+  </div>
+  <div class="charlas">
+    <div><h3>Tres charlas sorpresa</h3><p>Las iremos revelando de a poco en <a id="pista-red" target="_blank" rel="noopener">nuestras redes</a>.</p></div>
+    <ol id="charlas"></ol>
+  </div>
+  <div class="reto">
+    <div>
+      <h3>Networking con reto</h3>
+      <p>Recibes una tarjeta como esta. Visita el puesto de cada speaker, conversa y junta los seis sellos, uno por área. Quienes ganen se llevan un <strong>premio especial</strong>.</p>
+      <p id="sellos-aviso" role="status">Practica aquí: toca los recuadros para sellar tu tarjeta.</p>
+    </div>
+    <div class="sellos" id="sellos"><img src="img/tarjeta-sellos.webp" width="980" height="1400" loading="lazy" alt="Tarjeta de sellos de Tri-NeOS Gathering con seis recuadros: Dev IA, Seguridad, Habilidades Blandas, QA, Sistemas Operativos y Soporte Técnico"></div>
+  </div>
+  <div class="extra"><img src="img/mascota-taza.webp" width="570" height="740" loading="lazy" alt="La mascota en su trineo con una taza de chocolate caliente"><div><h3>Y de cierre, chocolatada</h3><p>Una taza caliente para seguir la conversación. Ese día también hay:</p><ul id="incluye"></ul></div></div>
+  <div id="programa"></div>
+</section>
+
+<section class="anterior" id="anterior">
+  <div class="ancho" id="anterior-contenido"></div>
+</section>
+
+<section class="ancho reserva" id="reserva">
+  <div class="titulo">
+    <h2>Guarda tu silla</h2>
+    <p><span id="fecha2"></span> <span id="lugar2"></span></p>
+    <button type="button" class="enlace" id="calendario">Agregar a mi calendario</button>
+  </div>
+  <img class="saluda" src="img/mascota-saluda.webp" alt="" width="527" height="413" loading="lazy">
+  <div id="reserva-contenido"></div>
+</section>
+
+<section class="ancho" id="areas">
+  <div class="titulo">
+    <h2>Áreas a conocer</h2>
+    <p>Elige un área para ver de qué va.</p>
+  </div>
+  <div class="areas">
+    <div class="letreros" id="letreros"></div>
+    <div class="area" id="area" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="ancho" id="preguntas">
+  <div class="titulo"><h2>Preguntas frecuentes</h2></div>
+  <div class="preguntas" id="lista-preguntas"></div>
+</section>
+
+<section class="carrera" id="carrera">
+  <div class="ancho">
+    <div class="titulo">
+      <h2>Carrera de pingüinos</h2>
+      <p>Cuatro trineos, una bajada y un solo botón. Salta los bugs, atrapa cafés y cae de panza cuesta abajo para salir disparado.</p>
+    </div>
+  </div>
+  <div class="pista" id="pista">
+    <canvas id="lienzo" tabindex="0" role="img" aria-label="Pista de la carrera. Se juega con la barra espaciadora o tocando la pantalla."></canvas>
+    <div class="marcador" id="marcador" hidden>
+      <div class="puesto"><b id="puesto">1/4</b><span id="crono">0.0 s</span></div>
+      <div class="avance" id="avance" aria-hidden="true"></div>
+      <div class="controles">
+        <button type="button" id="sonido" aria-pressed="false">Sonido: no</button>
+        <button type="button" id="pausa">Pausa</button>
+      </div>
+    </div>
+    <p class="grito" id="grito" aria-hidden="true"></p>
+    <div class="panel" id="panel"></div>
+  </div>
+  <p class="ancho ayuda"><span>Toca la pista o usa <kbd>Espacio</kbd>: saltar</span><span>Otra vez en el aire: panzazo</span><span>Panzazo en bajada: turbo</span></p>
+</section>
+
+<section class="arbol" id="arbol">
+  <div class="ancho arbol-rejilla">
+    <div class="arbol-titulo">
+      <h2>El árbol de los deseos</h2>
+      <p>Escribe un deseo, elige un adorno y cuélgalo. Gira el árbol con el dedo y toca un adorno para leerlo.</p>
+    </div>
+    <div class="arbol-lado">
+      <div class="arbol-lienzo" id="arbol3d"><p>Cargando el árbol…</p></div>
+      <div class="colgados">
+        <h3>En tu árbol: <span id="cuantos">0</span></h3>
+        <p id="colgados-ayuda"></p>
+        <div id="colgados-lista"></div>
+      </div>
+    </div>
+    <div class="arbol-panel">
+      <form id="deseo">
+        <label for="mensaje">Tu deseo</label>
+        <input id="mensaje" maxlength="120" autocomplete="off" enterkeyhint="done" required>
+        <div class="ideas" id="ideas" aria-label="Ideas de deseos"></div>
+        <fieldset><legend>Tu adorno: <span id="adorno-nombre"></span></legend><div class="adornos" id="adornos"></div></fieldset>
+        <details class="carta" id="carta" hidden>
+          <summary><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 2h28v20H2Z"/><path d="M2 3l14 11L30 3"/></svg><span>Envíanos una carta<small>Opcional</small></span></summary>
+          <label for="carta-texto">¿Qué te gustaría aprender o ver en los próximos eventos?</label>
+          <textarea id="carta-texto" rows="4" maxlength="1000"></textarea>
+          <label for="carta-nombre">Tu nombre (opcional)</label>
+          <input id="carta-nombre" maxlength="80" autocomplete="name">
+          <p id="carta-nota">Tu deseo se queda en este dispositivo. La carta sí le llega al equipo.</p>
+        </details>
+        <button class="boton" id="colgar">Colgar en el árbol</button>
+      </form>
+      <p class="aviso" id="aviso" role="status">Tus adornos se guardan solo en este dispositivo.</p>
+      <div class="mini">
+        <button type="button" id="foto">Guardar foto</button>
+        <button type="button" id="musica" aria-pressed="false">Música: no</button>
+        <button type="button" id="limpiar">Quitar mis adornos</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="campo" id="campo">
+    <h2>Arma tu equipo de nieve</h2>
+    <p>Hay un muñeco por cada área. Toca un montón de nieve tres veces: cuerpo, cabeza y accesorio.</p>
+    <p class="nieve-aviso" id="nieve-aviso" role="status"></p>
+    <div class="munecos" id="munecos"></div>
+    <button type="button" class="derretir" id="derretir" hidden>Derretir y empezar de nuevo</button>
+    <svg viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 35Q60 0 130 30T270 28 400 18V70H0Z" fill="#3B34C9" stroke="#8F7BFF"/><path d="M0 50Q90 22 190 46T400 40V70H0Z" fill="#8E8BFF"/></svg>
+  </div>
+  <div class="pie">
+    <nav id="redes" aria-label="Redes sociales"></nav>
+    <p>Tri-NeOS Gathering 2027. UnicornioCademy y Unicornio Recursivo.</p>
+  </div>
+</footer>
+
+<dialog class="visor" id="visor"><img alt=""><p></p>
+  <div><button type="button" data-paso="-1">Anterior</button><button type="button" data-paso="1">Siguiente</button><button type="button" data-cerrar>Cerrar</button></div>
+</dialog>
+
+<script src="js/datos.js"></script>
+<script src="js/pinguinos.js"></script>
+<script src="js/pagina.js"></script>
+<script src="js/fisica.js"></script>
+<script src="js/carrera.js"></script>
+<script src="js/arbol.js"></script>
+</body>
+</html>
