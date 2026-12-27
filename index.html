@@ -26,8 +26,8 @@
   <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="secciones">Menú</button>
   <nav id="secciones" aria-label="Secciones">
     <a href="#plan">El plan</a>
-    <a href="#anterior">Evento anterior</a>
     <a href="#areas">Áreas</a>
+    <a href="#anterior">Evento anterior</a>
     <a href="#preguntas">Preguntas</a>
     <a href="#carrera">Carrera</a>
     <a href="#arbol">Árbol</a>
@@ -73,6 +73,14 @@
     <div><h3>Tres charlas sorpresa</h3><p>Las iremos revelando de a poco en <a id="pista-red" target="_blank" rel="noopener">nuestras redes</a>.</p></div>
     <ol id="charlas"></ol>
   </div>
+  <div class="conocer" id="areas">
+    <h3>Seis áreas a conocer</h3>
+    <p>Cada área tiene su puesto. Elige una para ver de qué va.</p>
+    <div class="areas">
+      <div class="letreros" id="letreros"></div>
+      <div class="area" id="area" aria-live="polite"></div>
+    </div>
+  </div>
   <div class="reto">
     <div>
       <h3>Networking con reto</h3>
@@ -85,10 +93,6 @@
   <div id="programa"></div>
 </section>
 
-<section class="anterior" id="anterior">
-  <div class="ancho" id="anterior-contenido"></div>
-</section>
-
 <section class="ancho reserva" id="reserva">
   <div class="titulo">
     <h2>Guarda tu silla</h2>
@@ -99,15 +103,8 @@
   <div id="reserva-contenido"></div>
 </section>
 
-<section class="ancho" id="areas">
-  <div class="titulo">
-    <h2>Áreas a conocer</h2>
-    <p>Elige un área para ver de qué va.</p>
-  </div>
-  <div class="areas">
-    <div class="letreros" id="letreros"></div>
-    <div class="area" id="area" aria-live="polite"></div>
-  </div>
+<section class="anterior" id="anterior">
+  <div class="ancho" id="anterior-contenido"></div>
 </section>
 
 <section class="ancho" id="preguntas">

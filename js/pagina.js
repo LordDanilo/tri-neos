@@ -167,7 +167,7 @@ const ICONOS = {
     botones.forEach((b, i) => b.setAttribute('aria-pressed', i === n));
     $('#area').style.setProperty('--c', a.color);
     $('#area').innerHTML = `<button type="button" class="afiche" aria-label="Ampliar el afiche de ${esc(a.nombre)}"><img src="${afiches[n].src}" alt="" width="1122" height="1402"></button>
-      <div><h3>${esc(a.nombre)}</h3><p>${esc(a.texto)}</p><ul>${a.temas.map((t, i) => `<li style="--c:${COLORES[i % 4]}">${esc(t)}</li>`).join('')}</ul></div>`;
+      <div><h4>${esc(a.nombre)}</h4><p>${esc(a.texto)}</p><ul>${a.temas.map((t, i) => `<li style="--c:${COLORES[i % 4]}">${esc(t)}</li>`).join('')}</ul></div>`;
     $('.afiche').onclick = () => visor.abrir(afiches, n);
   };
   botones.forEach((b, i) => { b.onclick = () => elegir(i); });
