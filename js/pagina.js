@@ -197,7 +197,7 @@ const ICONOS = {
     b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
     const n = sellos.filter(x => x.getAttribute('aria-pressed') === 'true').length;
     $('#sellos').classList.toggle('llena', n === sellos.length);
-    $('#sellos-aviso').textContent = n === sellos.length ? '¡Tarjeta llena! Ahora gánatela de verdad el 9 de enero.'
+    $('#sellos-aviso').textContent = n === sellos.length ? '¡Tarjeta llena! Ahora gánatela de verdad el 16 de enero.'
       : n ? `${n} de ${sellos.length} sellos. ¡Sigue!` : 'Practica aquí: toca los recuadros para sellar tu tarjeta.';
   };
 }

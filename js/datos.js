@@ -6,8 +6,8 @@
    ===================================================================== */
 
 const EVENTO = {
-  inicio: '2027-01-09T14:00:00-04:00',
-  fin: '2027-01-09T18:00:00-04:00',
+  inicio: '2027-01-16T14:00:00-04:00',
+  fin: '2027-01-16T18:00:00-04:00',
 
   ciudad: 'Cochabamba, Bolivia',
   lugar: '',      // Vacío = "Lugar exacto por confirmar". Ej.: 'Café Tal, Calle Tal 123'
